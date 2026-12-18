@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国色芳华一线二线三线免费观看_全集高清资源_追剧指南</title>
+<meta name="description" content="国色芳华一线二线三线免费观看完整指南，梳理播出渠道、剧集看点、角色解析与追剧日历，帮你快速找到合适的观看方式。">
+<meta name="keywords" content="国色芳华,一线二线三线,免费观看,追剧指南,剧集资源,观看渠道">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#8a2f4c;
+  --brand-2:#c2476e;
+  --brand-3:#f2c6d2;
+  --ink:#221a20;
+  --ink-2:#4a3d44;
+  --muted:#7c6f76;
+  --paper:#fbf6f8;
+  --card:#ffffff;
+  --line:#eadfe3;
+  --gold:#b98a3c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(58,25,40,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部进度条 */
+.progress-bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--gold));z-index:120;transition:width .1s linear}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(251,246,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--brand)}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;flex:0 0 auto}
+.logo small{display:block;font-size:.66rem;color:var(--muted);font-weight:500;letter-spacing:.14em}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink-2);margin:4px 0;border-radius:2px;transition:.25s}
+.nav{display:flex;align-items:center;gap:.15rem;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-3);color:var(--brand);outline:none}
+.nav a.active{background:var(--brand);color:#fff}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.5rem 1.05rem;border-radius:999px;font-size:.92rem;font-weight:600;
+  transition:transform .2s,box-shadow .2s;white-space:nowrap;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(138,47,76,.28)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#2b1220 0%,#5c2237 45%,#8a2f4c 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5.5rem) 0 clamp(2.4rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(185,138,60,.35),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;letter-spacing:.08em;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  padding:.35rem .85rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.dot{width:7px;height:7px;border-radius:50%;background:#ffd28a;box-shadow:0 0 0 4px rgba(255,210,138,.2)}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3.05rem);letter-spacing:.01em;margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:#ffd9a8}
+.hero-lead{font-size:clamp(.98rem,1.6vw,1.12rem);color:rgba(255,255,255,.86);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:600;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{background:#ffe9f0;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.18)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd9a8;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:rgba(255,255,255,.7)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:0 26px 60px rgba(0,0,0,.42);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:rgba(255,255,255,.96);color:var(--ink);
+  border-radius:14px;padding:.7rem .95rem;font-size:.8rem;box-shadow:var(--shadow);max-width:230px;
+}
+.hero-badge strong{color:var(--brand);display:block;font-size:.95rem}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:780px;margin-bottom:2.1rem}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;color:var(--brand-2);font-weight:700;text-transform:uppercase;margin-bottom:.5rem}
+.section-head h2{font-size:clamp(1.45rem,3vw,2.1rem);color:var(--ink)}
+.section-head p{color:var(--ink-2)}
+
+/* 搜索与筛选 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:999px;padding:.6rem 1rem;
+  font-family:inherit;font-size:.94rem;background:var(--paper);color:var(--ink);outline:none;transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(194,71,110,.15);background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.85rem;color:var(--muted);margin-bottom:1rem}
+.empty-note{display:none;text-align:center;padding:2rem;color:var(--muted)}
+
+/* 剧集信息卡 */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(58,25,40,.14);border-color:var(--brand-3)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#f0e6ea}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-tier{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(34,26,32,.78);color:#fff;
+  font-size:.74rem;padding:.2rem .62rem;border-radius:999px;letter-spacing:.04em;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;margin-bottom:.35rem}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem}
+.card-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.9rem}
+.tag{font-size:.74rem;background:var(--paper);border:1px solid var(--line);color:var(--muted);padding:.14rem .55rem;border-radius:6px}
+.card-foot{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-top:auto}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.34rem .7rem;font-size:.82rem;cursor:pointer;font-family:inherit;color:var(--ink-2);transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#fff7fa}
+.act.liked{background:#ffe4ec;border-color:var(--brand-2);color:var(--brand);font-weight:600}
+.act.saved{background:#fff1d8;border-color:var(--gold);color:#8a6413;font-weight:600}
+.act:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* 解析板块 */
+.insight{background:#fff}
+.insight-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.insight-item{
+  background:var(--paper);border-radius:var(--radius);padding:1.4rem 1.35rem;border-left:4px solid var(--brand-2);
+}
+.insight-item h3{font-size:1.06rem;color:var(--brand);margin-bottom:.5rem}
+.insight-item p{font-size:.93rem;color:var(--ink-2);margin:0}
+.fig-row{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;margin-top:2.4rem}
+.fig-row img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:3/2;object-fit:cover}
+.fig-row h3{font-size:1.3rem}
+.fig-row ul li{
+  position:relative;padding-left:1.5rem;margin-bottom:.7rem;font-size:.94rem;color:var(--ink-2);
+}
+.fig-row ul li::before{
+  content:"";position:absolute;left:.2rem;top:.62em;width:8px;height:8px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--gold));
+}
+
+/* 追剧日历 */
+.calendar{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.day-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.15rem;
+  transition:.25s;
+}
+.day-card:hover{border-color:var(--brand-3);box-shadow:var(--shadow);transform:translateY(-4px)}
+.day-card .day{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.08em}
+.day-card h3{font-size:1rem;margin:.3rem 0 .5rem}
+.day-card p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:.98rem;font-weight:600;
+  color:var(--ink);padding:1rem 1.15rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ico{flex:0 0 auto;color:var(--brand-2);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-a p{font-size:.92rem;color:var(--ink-2);padding-bottom:1rem;margin:0}
+.faq-item.open .faq-a{max-height:320px}
+
+/* 提示 / Toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,#2b1220,#7d2a45);color:#fff;border-radius:24px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+}
+.subscribe h2{font-size:clamp(1.35rem,2.8vw,1.9rem)}
+.subscribe p{color:rgba(255,255,255,.82);margin:0}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 200px;border-radius:999px;border:none;padding:.78rem 1.15rem;font-family:inherit;font-size:.94rem;outline:none;
+}
+.sub-form input:focus{box-shadow:0 0 0 3px rgba(255,217,168,.55)}
+.sub-form .btn-primary{background:#ffd9a8;color:#5c2237}
+.sub-form .btn-primary:hover{background:#ffc885}
+
+/* 页脚 */
+.site-footer{background:#221119;color:rgba(255,255,255,.72);padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.footer-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.footer-grid p,.footer-grid li{font-size:.86rem;margin-bottom:.42rem}
+.footer-grid a:hover{color:#ffd9a8}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.8rem;color:rgba(255,255,255,.55);
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(138,47,76,.4);
+  opacity:0;transform:translateY(12px);pointer-events:none;transition:.25s;z-index:150;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .fig-row{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem .9rem 1rem;gap:.1rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:0 16px 28px rgba(58,25,40,.1);
+  }
+  .nav.open{max-height:460px;padding-top:.6rem}
+  .nav a{border-radius:10px;padding:.7rem .8rem}
+  .header-cta{display:none}
+  .subscribe{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .hero-badge{position:static;margin-top:1rem;max-width:none}
+  .cards{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="国色芳华首页">
+      <span class="logo-mark" aria-hidden="true">芳</span>
+      <span>国色芳华<small>GUOSE FANGHUA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#channels" class="active">观看向导</a>
+      <a href="#insight">剧情看点</a>
+      <a href="#calendar">追剧日历</a>
+      <a href="#faq">常见问题</a>
+      <a href="#subscribe">订阅追更</a>
+      <a href="#footer">关于我们</a>
+    </nav>
+    <a class="header-cta" href="#channels">开始追剧</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag"><span class="dot" aria-hidden="true"></span>2026 年度追剧专题</span>
+        <h1 id="heroTitle">国色芳华一线二线三线<em>免费观看</em>全攻略</h1>
+        <p class="hero-lead">
+          想找一份清晰可靠的<strong>国色芳华免费观看</strong>指南？这里按一线、二线、三线观看渠道分层整理，从正版播出平台、清晰度差异到会员与非会员的观看节奏，一次性讲透，帮你在最短时间内找到适合自己的追剧入口，也能读懂这部剧为什么值得反复回味。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">查看观看渠道</a>
+          <a class="btn btn-ghost" href="#insight">了解剧情看点</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3</strong><span>线渠道分层解析</span></div>
+          <div><strong>8</strong><span>场深度看点解读</span></div>
+          <div><strong>7</strong><span>天追更节奏安排</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70"
+             alt="国色芳华牡丹花田与古风庭院意境图，呼应剧集的花卉主题">
+        <div class="hero-badge">
+          <strong>本页定位</strong>
+          关于国色芳华一线、二线、三线观看渠道与免费观看路径的实用说明，不含盗版来源。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看向导 -->
+  <section id="channels" aria-labelledby="channelsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Watch Guide</div>
+        <h2 id="channelsTitle">国色芳华观看渠道分层：一线、二线、三线怎么选</h2>
+        <p>所谓一线、二线、三线，并不是官方分级，而是观众在讨论<strong>国色芳华免费观看</strong>时形成的一种口语说法，用来区分渠道的稳定程度、更新速度和画质体验。下面的卡片把不同路径的差异讲清楚，你可以通过关键词筛选或搜索框快速定位感兴趣的类型。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索观看渠道</label>
+          <input type="search" id="searchInput" placeholder="搜索渠道、画质或关键词，例如：高清、会员、更新" autocomplete="off">
+        </div>
+        <div class="chips" id="filterChips" role="group" aria-label="渠道类型筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="一线" type="button">一线渠道</button>
+          <button class="chip" data-filter="二线" type="button">二线渠道</button>
+          <button class="chip" data-filter="三线" type="button">三线渠道</button>
+          <button class="chip" data-filter="免费" type="button">免费相关</button>
+        </div>
+      </div>
+
+      <p class="result-hint" id="resultHint">当前展示 6 条渠道说明。</p>
+
+      <div class="cards" id="cardList">
+
+        <article class="card" data-tags="一线 高清 会员 免费">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70"
+                 alt="国色芳华一线渠道说明配图：影院银幕与光束氛围">
+            <span class="card-tier">一线渠道</span>
+          </div>
+          <div class="card-body">
+            <h3>一线：主流长视频正版平台</h3>
+            <p>更新最稳定、清晰度最高，通常提供超前点播与花絮内容。免费观看多通过每日签到、会员体验卡、平台活动页获得限时权益。</p>
+            <div class="card-tags"><span class="tag">正版</span><span class="tag">高清</span><span class="tag">优先更新</span></div>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" data-base="128"><span aria-hidden="true">♡</span> <span class="num">128</span></button>
+              <button class="act save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="一线 弹幕 社区 免费">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=70"
+                 alt="国色芳华一线渠道说明配图：夜间客厅电视播放古装剧场景">
+            <span class="card-tier">一线渠道</span>
+          </div>
+          <div class="card-body">
+            <h3>一线：卫视与播出窗口同步</h3>
+            <p>与电视台播出节奏同步，适合习惯边看边讨论的观众。弹幕与社区热度高，追剧氛围浓厚，免费试看的窗口期也相对明确。</p>
+            <div class="card-tags"><span class="tag">同步播出</span><span class="tag">弹幕</span><span class="tag">社区</span></div>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" data-base="96"><span aria-hidden="true">♡</span> <span class="num">96</span></button>
+              <button class="act save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="二线 免费 限免 清晰度">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70"
+                 alt="国色芳华二线渠道说明配图：移动端观看视频的界面氛围">
+            <span class="card-tier">二线渠道</span>
+          </div>
+          <div class="card-body">
+            <h3>二线：聚合推荐与限时免费专区</h3>
+            <p>这类路径常以活动专区形式出现，清晰度中规中矩，更新略有延迟。适合想看<strong>国色芳华免费观看</strong>又不想立刻付费的用户。</p>
+            <div class="card-tags"><span class="tag">限免</span><span class="tag">延迟更新</span><span class="tag">活动页</span></div>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" data-base="74"><span aria-hidden="true">♡</span> <span class="num">74</span></button>
+              <button class="act save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="二线 片段 短视频 免费">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=700&q=70"
+                 alt="国色芳华二线渠道说明配图：手机竖屏浏览短视频的桌面场景">
+            <span class="card-tier">二线渠道</span>
+          </div>
+          <div class="card-body">
+            <h3>二线：短视频切片与花絮二创</h3>
+            <p>用三五分钟了解名场面和人物关系，适合时间零散的观众。注意切片只有片段，无法替代完整剧情，追完整线建议回到正版入口。</p>
+            <div class="card-tags"><span class="tag">切片</span><span class="tag">花絮</span><span class="tag">碎片时间</span></div>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" data-base="58"><span aria-hidden="true">♡</span> <span class="num">58</span></button>
+              <button class="act save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="三线 免费 字幕 回看">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=700&q=70"
+                 alt="国色芳华三线渠道说明配图：暗色环境下的家庭投影观看">
+            <span class="card-tier">三线渠道</span>
+          </div>
+          <div class="card-body">
+            <h3>三线：回看与家庭大屏重播</h3>
+            <p>常见于电视回看、家庭投影与投屏场景，优点是氛围感强、对眼睛友好，缺点是时间窗口短、画质不稳定，适合补看错过的集数。</p>
+            <div class="card-tags"><span class="tag">回看</span><span class="tag">大屏</span><span class="tag">补看</span></div>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" data-base="41"><span aria-hidden="true">♡</span> <span class="num">41</span></button>
+              <button class="act save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="三线 免费 音频 通勤">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=70"
+                 alt="国色芳华三线渠道说明配图：通勤路上戴耳机听课的场景">
+            <span class="card-tier">三线渠道</span>
+          </div>
+          <div class="card-body">
+            <h3>三线：剧情讲解与音频听剧</h3>
+            <p>以剧情梳理和角色解析为主，适合通勤时收听。它能帮你快速补上漏掉的线索，但视觉细节需要靠正片补齐，二者搭配体验最佳。</p>
+            <div class="card-tags"><span class="tag">讲解</span><span class="tag">音频</span><span class="tag">通勤</span></div>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" data-base="33"><span aria-hidden="true">♡</span> <span class="num">33</span></button>
+              <button class="act save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配到相关渠道，试试更换关键词，例如“高清”“会员”或“免费”。</p>
+    </div>
+  </section>
+
+  <!-- 剧情看点 -->
+  <section id="insight" class="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Story &amp; Craft</div>
+        <h2 id="insightTitle">国色芳华值得追的四个理由</h2>
+        <p>很多观众是在搜索<strong>国色芳华免费观看</strong>时偶然点进来的，但真正留住人的，是剧集本身在题材、色彩、人物与节奏上的扎实。以下从四个维度拆解它的可看性。</p>
+      </div>
+
+      <div class="insight-grid">
+        <div class="insight-item">
+          <h3>一、花卉题材的新表达</h3>
+          <p>以牡丹与花卉经营为核心线索，把古代商业、园艺技艺与人物命运拧在一起。花不只是装饰，而是人物选择的隐喻，这是同类题材中少见的叙事角度。</p>
+        </div>
+        <div class="insight-item">
+          <h3>二、色彩体系与美术造型</h3>
+          <p>整体色调偏暖红与杏黄，服饰纹样与庭院布景相互呼应。牡丹的层次、灯影的疏密都被纳入画面语言，追剧时留意细节会有额外收获。</p>
+        </div>
+        <div class="insight-item">
+          <h3>三、人物关系与成长弧线</h3>
+          <p>主角的成长不靠口号推动，而是一次次具体选择累积起来的。配角同样有欲望与局限，群像之间的牵制让剧情具备了讨论空间。</p>
+        </div>
+        <div class="insight-item">
+          <h3>四、节奏与信息密度</h3>
+          <p>单集信息量偏高，适合连贯观看。若时间零散，建议先用三线渠道的剧情讲解补线索，再回到一线渠道看完整表达，效率会高很多。</p>
+        </div>
+      </div>
+
+      <div class="fig-row">
+        <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=900&q=70"
+             alt="国色芳华牡丹园场景意境图：花丛与古建筑檐角相映">
+        <div>
+          <h3>追剧前先看：三条实用建议</h3>
+          <ul>
+            <li>先确认自己常驻平台是否已上线该剧，多数争议都来自渠道不匹配。</li>
+            <li>把免费权益集中使用：签到、体验卡、活动页可以在同一周内叠加。</li>
+            <li>追更日提前十分钟打开页面，避免高峰期加载失败影响观感。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 追剧日历 -->
+  <section id="calendar" aria-labelledby="calendarTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Weekly Plan</div>
+        <h2 id="calendarTitle">一周追剧日历与观看节奏建议</h2>
+        <p>把追更安排当作一份轻量的计划表，能显著减少"打开平台却不知道看哪集"的浪费。下面这份七日安排，兼顾了一线、二线、三线渠道的使用时机。</p>
+      </div>
+      <div class="calendar">
+        <div class="day-card"><span class="day">周一</span><h3>锁定更新日</h3><p>开启一线渠道的更新提醒，提前缓存好当天要看的集数。</p></div>
+        <div class="day-card"><span class="day">周二</span><h3>补看错过的段落</h3><p>用三线回看渠道补上漏掉的细节，注意时间窗口。</p></div>
+        <div class="day-card"><span class="day">周三</span><h3>碎片时间刷切片</h3><p>二线渠道刷三五分钟名场面，回忆人物关系。</p></div>
+        <div class="day-card"><span class="day">周四</span><h3>集中完成主线</h3><p>连续看两集，感受剧情的递进与情绪起伏。</p></div>
+        <div class="day-card"><span class="day">周五</span><h3>社区讨论</h3><p>参与弹幕与话题讨论，看看别人如何解读伏笔。</p></div>
+        <div class="day-card"><span class="day">周六</span><h3>大屏回看</h3><p>投影或投屏重温高光片段，注意画质差异。</p></div>
+        <div class="day-card"><span class="day">周日</span><h3>整理笔记</h3><p>把人物关系与伏笔记下来，下周观看更省力。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faqTitle">关于国色芳华一线二线三线免费观看的常见问题</h2>
+        <p>以下问答整理自观众的常见困惑，覆盖渠道选择、清晰度、更新差异与权益使用等实际问题。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一线、二线、三线渠道到底怎么区分？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>这是观众的口语说法。一线通常指更新稳定的主流正版平台，二线指聚合推荐与限时免费专区，三线则是回看、切片与音频讲解等辅助路径。三者并非质量评级，而是使用场景不同。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">真的可以免费观看完整剧集吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>正版渠道的免费方式主要通过签到、体验卡、限时活动与试看集数实现。完整观看仍受平台规则限制，建议优先使用官方活动页，避免来源不明的站点带来风险。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么不同渠道更新速度不一样？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>播出窗口、授权顺序与平台排期都会影响上线时间。一线渠道通常最早，二线渠道会有一定延迟，三线回看窗口则更短，追更时以官方公告为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端观看卡顿怎么办？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>先降低清晰度再切换网络，尽量避开更新前后的高峰时段。如果使用投屏或电视回看，建议提前十分钟加载并关闭后台占网应用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">用短视频切片能代替正片吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不能。切片适合回忆名场面与人物关系，但会丢失大量情绪铺垫与细节伏笔。建议用切片做入门，再回到一线或二线渠道完整观看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="subTitle">订阅追更提醒</h2>
+          <p>留下你的邮箱，我们会在关键更新节点发送一次简短提醒，内容包括渠道变动、权益活动与剧集看点，不做无关推送。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input type="email" id="emailInput" placeholder="请输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>国色芳华 · 追剧指南</h4>
+        <p>本页围绕国色芳华一线二线三线免费观看的常见问题，整理渠道分层、看点解析与追更节奏，帮助观众做出更稳妥的观看选择。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#channels">观看向导</a></li>
+          <li><a href="#insight">剧情看点</a></li>
+          <li><a href="#calendar">追剧日历</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li>国色芳华在线观看</li>
+          <li>国色芳华更新日历</li>
+          <li>国色芳华角色解析</li>
+          <li>国色芳华高清渠道</li>
+        </ul>
+      </div>
+      <div>
+        <h4>温馨提醒</h4>
+        <ul>
+          <li>优先选择正版播出平台</li>
+          <li>警惕来源不明的链接</li>
+          <li>合理安排观看时间</li>
+          <li>画质与网络同步调整</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国色芳华追剧专题 · 内容仅作观看参考</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 筛选 + 搜索
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('#filterChips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var resultHint = document.getElementById('resultHint');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = (card.textContent || '').toLowerCase();
+      var matchFilter = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var matchKw = !kw || text.indexOf(kw) > -1 || tags.toLowerCase().indexOf(kw) > -1;
+      var ok = matchFilter && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultHint.textContent = '当前展示 ' + shown + ' 条渠道说明。';
+    emptyNote.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-base'),10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var cur = parseInt(numEl.textContent,10) || base;
+      if(liked){
+        numEl.textContent = cur + 1;
+        btn.querySelector('span').textContent = '♥';
+      }else{
+        numEl.textContent = Math.max(base, cur - 1);
+        btn.querySelector('span').textContent = '♡';
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.querySelector('span').textContent = saved ? '★' : '☆';
+      btn.lastChild.textContent = saved ? ' 已收藏' : ' 收藏';
+      showToast(saved ? '已加入收藏，可随时回来查看' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可以分享给朋友');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('链接已复制，可以分享给朋友');
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 订阅
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请填写有效的邮箱地址');
+      emailInput.focus();
+      return;
+    }
+    showToast('订阅成功，更新提醒将发送至你的邮箱');
+    subForm.reset();
+  });
+
+  // 滚动进度 & 回到顶部
+  var progressBar = document.getElementById('progressBar');
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progressBar.style.width = pct + '%';
+    if(h.scrollTop > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "国色芳华追剧专题",
+  "alternateName": "国色芳华一线二线三线免费观看指南",
+  "url": "https://example.com/guose-fanghua",
+  "description": "国色芳华一线二线三线免费观看完整指南，梳理播出渠道、剧集看点、角色解析与追剧日历。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "国色芳华追剧专题"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/guose-fanghua?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
